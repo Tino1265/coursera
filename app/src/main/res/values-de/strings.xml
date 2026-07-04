@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">neu</string>
+    <string name="titulo_app">Mein Hallo Welt</string>
+    <string name="texto">El texto de la aplicacion</string>\]
+    <string name="bienvenida">Der Bewerbungstext</string>
+    <string name="boton">Eingeben</string>
+</resources>

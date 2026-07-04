@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">nuevo</string>
+    <string name="titulo_app">Mi Hola Mundo</string>
+    <string name="texto">El texto de la aplicacion</string>\]
+    <string name="bienvenida">Bienvenidos</string>
+    <string name="boton">Entrar</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">nouveau</string>
+    <string name="titulo_app">Mon bonjour le monde</string>
+    <string name="texto">Le texte de lapplication</string>\]
+    <string name="bienvenida">Accueillir</string>
+    <string name="boton">Entrer</string>
+</resources>
